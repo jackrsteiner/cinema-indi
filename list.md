@@ -118,6 +118,7 @@ Memento
 Midnight in Paris
 Muppet Treasure Island
 My Neighbor Totoro
+Napoleon Dynamite
 Nick and Norah's Infinite Playlist
 The Nightmare Before Christmas
 Ocean's Eleven (2001)
@@ -150,6 +151,7 @@ Saving Private Ryan
 Schindler's List
 Scott Pilgrim vs. the World
 Scream (1996)
+Searching for Bobby Fischer
 The Secret Life of Walter Mitty (2013)
 Seinfeld (series)
 Shaun of the Dead
