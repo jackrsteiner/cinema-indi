@@ -3261,6 +3261,38 @@
     "title": "My Neighbor Totoro",
     "year": 1988
   },
+  "Napoleon Dynamite": {
+    "genre": [
+      "Comedy"
+    ],
+    "guide_fetched_at": "2026-12-05T03:04:39Z",
+    "guide_votes_note": "vote breakdown unavailable: schema has no vote field",
+    "imdb_certificate": "PG",
+    "imdb_id": "tt0374900",
+    "imdb_rating": 7.0,
+    "imdb_votes": 259884,
+    "kind": "film",
+    "list_title": "Napoleon Dynamite",
+    "metascore": 64,
+    "omdb_fetched_at": "2026-12-05T03:04:38Z",
+    "omdb_poster": "https://m.media-amazon.com/images/M/MV5BNjYwNTA3MDIyMl5BMl5BanBnXkFtZTYwMjIxNjA3._V1_QL75_UX380_CR0,8,380,562_.jpg",
+    "ongoing": false,
+    "parents_guide": {
+      "drugs": "None",
+      "frightening": "None",
+      "profanity": "None",
+      "sex": "Mild",
+      "violence": "Mild"
+    },
+    "parents_guide_votes": {},
+    "plot": "A listless and alienated teenager helps his new friend win the class presidency in their small western high school, while dealing with his bizarre family life back home.",
+    "rated": "PG",
+    "runtime_min": 96,
+    "title": "Napoleon Dynamite",
+    "total_seasons": null,
+    "year": 2004,
+    "year_end": null
+  },
   "Nick and Norah's Infinite Playlist": {
     "genre": [
       "Comedy",
@@ -4054,6 +4086,40 @@
     "title": "Scream",
     "total_seasons": null,
     "year": 1996,
+    "year_end": null
+  },
+  "Searching for Bobby Fischer": {
+    "genre": [
+      "Biography",
+      "Drama",
+      "Sport"
+    ],
+    "guide_fetched_at": "2026-12-05T03:04:39Z",
+    "guide_votes_note": "vote breakdown unavailable: schema has no vote field",
+    "imdb_certificate": "PG",
+    "imdb_id": "tt0108065",
+    "imdb_rating": 7.3,
+    "imdb_votes": 45105,
+    "kind": "film",
+    "list_title": "Searching for Bobby Fischer",
+    "metascore": 89,
+    "omdb_fetched_at": "2026-12-05T03:04:39Z",
+    "omdb_poster": "https://m.media-amazon.com/images/M/MV5BYjhmMDU3MTctN2M3Ny00YTBhLWExZmUtYmRlZTAxNDhmZTQ1XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "ongoing": false,
+    "parents_guide": {
+      "drugs": "Mild",
+      "frightening": "None",
+      "profanity": "None",
+      "sex": "None",
+      "violence": "None"
+    },
+    "parents_guide_votes": {},
+    "plot": "A prepubescent chess prodigy is encouraged to harden himself in order to become a champion like the famous but unlikable Bobby Fischer.",
+    "rated": "PG",
+    "runtime_min": 109,
+    "title": "Searching for Bobby Fischer",
+    "total_seasons": null,
+    "year": 1993,
     "year_end": null
   },
   "Seinfeld (series)": {
