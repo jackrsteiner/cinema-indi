@@ -96,6 +96,7 @@ Jojo Rabbit
 Josie and the Pussycats (2001)
 Juno (2007)
 Jurassic Park
+Kicking and Screaming (1995)
 Kiki's Delivery Service
 Kill Bill: Vol. 1
 Kill Bill: Vol. 2
@@ -110,6 +111,7 @@ The Life Aquatic with Steve Zissou
 A Little Princess (1995)
 Little Shop of Horrors (1986)
 Logan's Run (1976)
+Lost in Translation
 Mad Max 2: The Road Warrior
 The Man Who Planted Trees (1987)
 Mary Poppins
@@ -146,6 +148,7 @@ Robot Dreams
 The Royal Tenenbaums
 Rugrats (1991 series)
 Rushmore
+Safety Not Guaranteed
 Salute Your Shorts (series)
 Saving Private Ryan
 Schindler's List
