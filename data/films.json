@@ -2700,6 +2700,40 @@
     "year": 1993,
     "year_end": null
   },
+  "Kicking and Screaming (1995)": {
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "guide_fetched_at": "2026-12-07T09:55:09Z",
+    "guide_votes_note": "vote breakdown unavailable: schema has no vote field",
+    "imdb_certificate": "R",
+    "imdb_id": "tt0113537",
+    "imdb_rating": 6.6,
+    "imdb_votes": 16170,
+    "kind": "film",
+    "list_title": "Kicking and Screaming",
+    "metascore": 75,
+    "omdb_fetched_at": "2026-12-07T09:55:09Z",
+    "omdb_poster": "https://m.media-amazon.com/images/M/MV5BNDY3NjUyODMtMGY5OS00M2Q1LTllOGItZGQ0YTFiNjhhNDZiXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "ongoing": false,
+    "parents_guide": {
+      "drugs": "Moderate",
+      "frightening": "None",
+      "profanity": "Moderate",
+      "sex": "Moderate",
+      "violence": "None"
+    },
+    "parents_guide_votes": {},
+    "plot": "A bunch of guys hang around their college for months after graduation, continuing a life much like the one before graduation.",
+    "rated": "R",
+    "runtime_min": 96,
+    "title": "Kicking and Screaming",
+    "total_seasons": null,
+    "year": 1995,
+    "year_end": null
+  },
   "Kiki's Delivery Service": {
     "genre": [
       "Animation",
@@ -3034,6 +3068,39 @@
     "title": "Logan's Run",
     "total_seasons": null,
     "year": 1976,
+    "year_end": null
+  },
+  "Lost in Translation": {
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "guide_fetched_at": "2026-12-07T09:55:10Z",
+    "guide_votes_note": "vote breakdown unavailable: schema has no vote field",
+    "imdb_certificate": "R",
+    "imdb_id": "tt0335266",
+    "imdb_rating": 7.7,
+    "imdb_votes": 535644,
+    "kind": "film",
+    "list_title": "Lost in Translation",
+    "metascore": 91,
+    "omdb_fetched_at": "2026-12-07T09:55:09Z",
+    "omdb_poster": "https://m.media-amazon.com/images/M/MV5BMTUxMzk0NDg1MV5BMl5BanBnXkFtZTgwNDg0NjkxMDI@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+    "ongoing": false,
+    "parents_guide": {
+      "drugs": "Mild",
+      "frightening": "None",
+      "profanity": "Mild",
+      "sex": "Moderate",
+      "violence": "None"
+    },
+    "parents_guide_votes": {},
+    "plot": "A fading movie star and a neglected married young woman come to be unlikely soulmates in Tokyo.",
+    "rated": "R",
+    "runtime_min": 102,
+    "title": "Lost in Translation",
+    "total_seasons": null,
+    "year": 2003,
     "year_end": null
   },
   "Léon: The Professional": {
@@ -3922,6 +3989,40 @@
     "title": "Rushmore",
     "total_seasons": null,
     "year": 1999,
+    "year_end": null
+  },
+  "Safety Not Guaranteed": {
+    "genre": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "guide_fetched_at": "2026-12-07T09:55:10Z",
+    "guide_votes_note": "vote breakdown unavailable: schema has no vote field",
+    "imdb_certificate": "R",
+    "imdb_id": "tt1862079",
+    "imdb_rating": 6.9,
+    "imdb_votes": 135996,
+    "kind": "film",
+    "list_title": "Safety Not Guaranteed",
+    "metascore": 72,
+    "omdb_fetched_at": "2026-12-07T09:55:10Z",
+    "omdb_poster": "https://m.media-amazon.com/images/M/MV5BZDAzYTlhZjktNmFkNi00YzZjLWI4NmMtYWI1MWJiYzYwNTlkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "ongoing": false,
+    "parents_guide": {
+      "drugs": "Mild",
+      "frightening": "None",
+      "profanity": "Moderate",
+      "sex": "Mild",
+      "violence": "None"
+    },
+    "parents_guide_votes": {},
+    "plot": "Three magazine employees head out on an assignment to interview a guy who placed a classified advertisement seeking a companion for time travel.",
+    "rated": "R",
+    "runtime_min": 86,
+    "title": "Safety Not Guaranteed",
+    "total_seasons": null,
+    "year": 2012,
     "year_end": null
   },
   "Salute Your Shorts (series)": {
