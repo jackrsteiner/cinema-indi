@@ -968,6 +968,40 @@
     "year": 1941,
     "year_end": null
   },
+  "City of Ember": {
+    "genre": [
+      "Adventure",
+      "Drama",
+      "Family"
+    ],
+    "guide_fetched_at": "2026-12-09T21:22:12Z",
+    "guide_votes_note": "vote breakdown unavailable: schema has no vote field",
+    "imdb_certificate": "PG",
+    "imdb_id": "tt0970411",
+    "imdb_rating": 6.4,
+    "imdb_votes": 73556,
+    "kind": "film",
+    "list_title": "City of Ember",
+    "metascore": 58,
+    "omdb_fetched_at": "2026-12-09T21:22:11Z",
+    "omdb_poster": "https://m.media-amazon.com/images/M/MV5BMTU3MDE4MDU1Nl5BMl5BanBnXkFtZTcwNDM2NDI5MQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "ongoing": false,
+    "parents_guide": {
+      "drugs": "None",
+      "frightening": "Mild",
+      "profanity": "None",
+      "sex": "None",
+      "violence": "Mild"
+    },
+    "parents_guide_votes": {},
+    "plot": "For generations, the people of the City of Ember have flourished in an amazing world of glittering lights. But Ember's once powerful generator is failing and the great lamps that illuminate the city are starting to flicker.",
+    "rated": "PG",
+    "runtime_min": 90,
+    "title": "City of Ember",
+    "total_seasons": null,
+    "year": 2008,
+    "year_end": null
+  },
   "Clarissa Explains It All (series)": {
     "genre": [
       "Comedy",
