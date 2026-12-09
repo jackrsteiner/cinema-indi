@@ -35,6 +35,7 @@ The Chipmunk Adventure
 A Christmas Carol (1951)
 Cinema Paradiso
 Citizen Kane
+City of Ember
 Clarissa Explains It All (series)
 Cronos
 Crouching Tiger, Hidden Dragon
