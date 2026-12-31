@@ -300,6 +300,8 @@ def enrich(entries, cache, overrides, *, omdb_key, tmdb_key=None, refresh=False,
         key = entry["key"]
         rec = dict(cache.get(key, {}))
         ov = overrides.get(key, {})
+        if ov.get("imdb_id") and rec.get("imdb_id") and rec["imdb_id"] != ov["imdb_id"]:
+            rec = {}  # cached under a different title: drop it so everything is refetched
         rec["list_title"] = entry["title"]
         rec.pop("error", None)
         try:

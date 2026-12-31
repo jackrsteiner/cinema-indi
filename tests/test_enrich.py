@@ -103,6 +103,19 @@ class Enrich(unittest.TestCase):
         self.assertEqual(len([u for u in log if enrich.IMDB_GRAPHQL_URL in u]), 1)
         self.assertEqual(out["The Princess Bride"]["imdb_certificate"], "PG")
 
+    def test_override_imdb_id_replaces_wrong_cached_title(self):
+        log = []
+        cached = {"The Princess Bride": {"imdb_id": "tt9999999", "title": "Wrong", "genre": [],
+                                         "parents_guide": {"violence": "Severe"}, "parents_guide_votes": {},
+                                         "tmdb_poster": "old.jpg", "guide_fetched_at": enrich._now()}}
+        out = enrich.enrich(parse_list("The Princess Bride\n"), cached, {"The Princess Bride": {"imdb_id": "tt0093779"}},
+                            omdb_key="k", fetch=fake_fetch(log), log=lambda *a: None)
+        rec = out["The Princess Bride"]
+        self.assertTrue(any("i=tt0093779" in u for u in log))
+        self.assertEqual(rec["imdb_id"], "tt0093779")
+        self.assertNotEqual(rec["parents_guide"].get("violence"), "Severe")
+        self.assertNotIn("tmdb_poster", rec)
+
     def test_votes_query_falls_back(self):
         os.environ["IMDB_VOTE_FIELDS"] = "id text voteCount"
         calls = []
