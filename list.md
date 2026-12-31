@@ -12,6 +12,7 @@ The American Astronaut
 American Pie (1999)
 Apollo 13
 Army of Darkness
+Away (2019)
 Back to the Future
 Back to the Future Part II
 Back to the Future Part III
